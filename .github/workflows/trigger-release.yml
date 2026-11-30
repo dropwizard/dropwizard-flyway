@@ -15,7 +15,7 @@ on:
         type: string
 jobs:
   release:
-    uses: dropwizard/workflows/.github/workflows/trigger-release.yml@08d8cd1c39948aed33762fa94c77c42785f9019b # main
+    uses: dropwizard/workflows/.github/workflows/trigger-release.yml@49c7c09c6a06130e03e5479f49a5d5c6097fec53 # main
     secrets: inherit
     with:
       releaseVersion: ${{ inputs.releaseVersion }}
